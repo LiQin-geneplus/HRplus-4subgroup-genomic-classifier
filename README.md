@@ -18,7 +18,7 @@ This repository **only contains the R scripts** used to reproduce the main analy
 
 ```text
 .
-├── R代码/                     # Directory containing all R analysis scripts
+├── R_scripts/                     # Directory containing all R analysis scripts
 │   ├── 1. Oncoplot for all.R
 │   ├── 2. SomaticInteractions_BH_FDR.R
 │   ├── 3. Mutation_rate_comparison_BH_FDR.R
